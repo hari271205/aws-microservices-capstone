@@ -1,0 +1,11 @@
+version: 0.2
+
+env:
+  parameter-store:
+    STAGING_URL: "/microservices/staging/alb_url"
+
+phases:
+  build:
+    commands:
+      - chmod +x tests/integration-test.sh
+      - ./tests/integration-test.sh
